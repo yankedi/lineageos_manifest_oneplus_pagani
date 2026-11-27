@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <!-- Platform & CAF overrides for OnePlus 13T (paganic) on LineageOS 24.0 -->
+  <remove-project name="LineageOS/android_build_soong" />
+  <project path="build/soong"
+           name="yankedi/android_build_soong"
+           remote="github"
+           revision="refs/heads/lineage-24.0"
+           groups="pdk,tradefed,sysui-studio" />
+
+  <remove-project name="LineageOS/android_frameworks_av" />
+  <project path="frameworks/av"
+           name="yankedi/android_frameworks_av"
+           remote="github"
+           revision="refs/heads/lineage-24.0"
+           groups="pdk,sysui-studio" />
+
+  <remove-project name="LineageOS/android_frameworks_base" />
+  <project path="frameworks/base"
+           name="yankedi/oneplus-13T_android_frameworks_base"
+           remote="github"
+           revision="refs/heads/lineage-24.0"
+           groups="pdk-cw-fs,pdk-fs,sysui-studio"
+           clone-depth="1" />
+
+  <remove-project name="LineageOS/android_frameworks_native" />
+  <project path="frameworks/native"
+           name="yankedi/android_frameworks_native"
+           remote="github"
+           revision="refs/heads/lineage-24.0"
+           groups="pdk,sysui-studio" />
+
+  <remove-project name="LineageOS/android_device_qcom_sepolicy_vndr"
+                  path="device/qcom/sepolicy_vndr/sm8750" />
+  <project path="device/qcom/sepolicy_vndr/sm8750"
+           name="yankedi/android_device_qcom_sepolicy_vndr"
+           remote="github"
+           revision="refs/heads/lineage-24.0-caf-sm8750"
+           groups="qcom,pakala-vendor" />
+
+  <remove-project name="LineageOS/android_hardware_qcom_thermal"
+                  path="hardware/qcom-caf/thermal" />
+  <project path="hardware/qcom-caf/thermal"
+           name="yankedi/android_hardware_qcom_thermal"
+           remote="github"
+           revision="refs/heads/lineage-24.0"
+           groups="qcom,kaanapali-vendor" />
+
+  <remove-project name="LineageOS/android_packages_apps_Aperture" />
+  <project path="packages/apps/Aperture"
+           name="yankedi/android_packages_apps_Aperture"
+           remote="github"
+           revision="refs/heads/lineage-24.0" />
+
+  <!-- OnePlus 13T (paganic) device, hardware, and kernel sources -->
+  <project path="device/oneplus/paganic"
+           name="yankedi/android_device_oneplus_pagani"
+           remote="github"
+           revision="refs/heads/lineage-24.0"
+           clone-depth="1" />
+  <project path="device/oneplus/sm8750-common"
+           name="yankedi/android_device_oneplus-13T_common"
+           remote="github"
+           revision="refs/heads/lineage-24.0"
+           clone-depth="1" />
+  <project path="hardware/oplus"
+           name="yankedi/android_hardware_oplus"
+           remote="github"
+           revision="refs/heads/lineage-24.0"
+           clone-depth="1" />
+  <project path="kernel/oneplus/sm8750"
+           name="yankedi/android_kernel_oneplus_sm8750"
+           remote="github"
+           revision="refs/heads/lineage-24.0"
+           clone-depth="1" />
+  <project path="kernel/oneplus/sm8750-modules"
+           name="yankedi/android_kernel_oneplus-13T_sm8750-modules"
+           remote="github"
+           revision="refs/heads/lineage-24.0"
+           clone-depth="1" />
+  <project path="kernel/oneplus/sm8750-devicetrees"
+           name="LineageOS/android_kernel_oneplus_sm8750-devicetrees"
+           remote="github"
+           revision="refs/heads/lineage-24.0"
+           clone-depth="1" />
+
+  <!-- Proprietary vendor blobs and OPlusCamera port -->
+  <project path="vendor/oneplus/paganic"
+           name="yankedi/proprietary_vendor_oneplus_pagani"
+           remote="github"
+           revision="refs/heads/lineage-24.0"
+           clone-depth="1" />
+  <project path="vendor/oneplus/sm8750-common"
+           name="TheMuppets/proprietary_vendor_oneplus_sm8750-common"
+           remote="github"
+           revision="refs/heads/lineage-24.0"
+           clone-depth="1" />
+  <project path="vendor/oplus/camera"
+           name="yankedi/proprietary_vendor_oplus_camera"
+           remote="github"
+           revision="refs/heads/lineage-24.0"
+           clone-depth="1" />
+
+</manifest>
